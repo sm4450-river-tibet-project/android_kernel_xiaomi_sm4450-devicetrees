@@ -264,13 +264,7 @@ _platform_map = {
     },
     "ravelin": {
         "dtb_list": [
-            # keep sorted
-            {"name": "ravelin.dtb"},
-            {"name": "ravelinp.dtb"},
-            {"name": "ravelin-sg.dtb"},
-            {"name": "ravelinp-sg.dtb"},
-            {"name": "ravelin-4gb.dtb"},
-            {"name": "ravelinp-4gb.dtb"},
+            {"name": "ravelin-sky.dtb"},
         ],
         "dtbo_list": [
             # keep sorted
