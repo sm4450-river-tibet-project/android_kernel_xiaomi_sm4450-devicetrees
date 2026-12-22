@@ -1,0 +1,167 @@
+&{/soc/rsc@17a00000} {
+	rpmh-regulator-ldob15 {
+		L15B: regulator-pm6450-l15 {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc/remoteproc-adsp@03000000/glink-edge} {
+	audio_gpr: qcom,gpr {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	cam_cci0: qcom,cci0@ac15000 {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_active_rst0: cam_sensor_active_rst0 {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_active_rst2: cam_sensor_active_rst2 {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk0_active: cam_sensor_mclk0_active {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk0_suspend: cam_sensor_mclk0_suspend {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk2_active: cam_sensor_mclk2_active {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk2_suspend: cam_sensor_mclk2_suspend {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk3_active: cam_sensor_mclk3_active {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_mclk3_suspend: cam_sensor_mclk3_suspend {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_suspend_rst0: cam_sensor_suspend_rst0 {
+		status = "disabled";
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	cam_sensor_suspend_rst2: cam_sensor_suspend_rst2 {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	lpass_audio_hw_vote: vote_lpass_audio_hw {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	spf_core_platform {
+		lpass_cdc: lpass-cdc {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc} {
+	lpass_core_hw_vote: vote_lpass_core_hw {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	spf_core_platform {
+		lpi_tlmm: lpi_pinctrl@3440000 {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc} {
+	spf_core_platform {
+		msm_audio_ion: qcom,msm-audio-ion {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	nfc {
+		nfc_enable_active: nfc_enable_active {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	nfc {
+		nfc_enable_suspend: nfc_enable_suspend {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	nfc {
+		nfc_int_active: nfc_int_active {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc/pinctrl@f000000} {
+	nfc {
+		nfc_int_suspend: nfc_int_suspend {
+			status = "disabled";
+		};
+	};
+};
+
+&{/soc} {
+	spf_core_platform: spf_core_platform {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	stub_codec: qcom,msm-stub-codec {
+		status = "disabled";
+	};
+};
+
+&{/soc} {
+	qcom,msm-dai-cdc-dma {
+		va_cdc_dma_0_tx: qcom,msm-dai-va-cdc-dma-0-tx {
+			status = "disabled";
+		};
+	};
+};
