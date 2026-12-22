@@ -1,0 +1,15 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+#include "shikra-evk.dtsi"
+
+&tlmm {
+	lpi_en_hog: lpi-en-hog {
+		gpio-hog;
+		gpios = <113 GPIO_ACTIVE_HIGH>;
+		output-high;
+		line-name = "lpi-en";
+	};
+};

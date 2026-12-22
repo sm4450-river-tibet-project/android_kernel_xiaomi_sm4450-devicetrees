@@ -1,0 +1,55 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ */
+
+#include "shikra.dtsi"
+#include "shikra-pm8150-regulator.dtsi"
+#include "shikra-pcie.dtsi"
+#include "shikra-usb.dtsi"
+#include "shikra-pmic-overlay-pm8150.dtsi"
+#include "shikra-iqs-usb.dtsi"
+
+/ {
+	model = "Qualcomm Technologies, Inc. Shikra IQS SoC";
+	compatible = "qcom,shikra-iqs";
+	qcom,msm-id = <759 0x10000>;
+};
+
+&tlmm {
+	qcom,gpios-reserved = <115 116 6 7 8 9 14 15 16 17 49>;
+};
+
+&qcom_dma_heaps {
+	qcom,audio {
+		qcom,dma-heap-name = "qcom,audio";
+		qcom,dma-heap-type = <HEAP_TYPE_CARVEOUT>;
+		memory-region = <&audio_mdsp_carveout_mem>;
+	};
+};
+
+&i2c4 {
+	status = "ok";
+	gt9xx-i2c@5d {
+		compatible = "goodix,gt928";
+		reg = <0x5d>;
+		status = "disabled";
+	};
+
+	touch: tsc2004@48 {
+		compatible = "ti,tsc2004";
+		reg = <0x48>;
+		status = "okay";
+		interrupt-parent = <&tlmm>;
+		interrupts = <85 IRQ_TYPE_EDGE_FALLING>;
+		reset-gpios = <&tlmm 76 0x1>;
+		irq-gpios = <&tlmm 85 0x1>;
+		vio-supply = <&touch_panel_extavdd>;
+		ti,esd-recovery-timeout-ms = <1000>;
+		touchscreen-min-x = <290>;
+		touchscreen-size-x = <3656>;
+		touchscreen-min-y = <220>;
+		touchscreen-size-y = <3831>;
+		touchscreen-inverted-y;
+	};
+};
