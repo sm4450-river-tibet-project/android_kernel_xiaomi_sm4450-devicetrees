@@ -1,0 +1,48 @@
+/dts-v1/;
+
+#include "ravelin.dtsi"
+
+#include "display/ravelin-sde.dtsi"
+#include "display/ravelin-sde-display.dtsi"
+
+/* Sky's own carveout map — the ravelin reference describes the IDP board. */
+#include "sky-reserved-memory.dtsi"
+
+/* 4GB board profile: gunyah VM services and display dma-heap stay off. */
+#include "sky-low-memory.dtsi"
+
+/ {
+	model = "Xiaomi Sky 4GB";
+	compatible = "qcom,ravelin-qrd", "qcom,ravelin", "qcom,qrd";
+	qcom,msm-id = <0x238 0x10000>;
+	qcom,board-id = <0x00 0x600>;
+
+	chosen {
+	};
+};
+
+/* 4GB variant memshare client_3 size (was pulled in via ravelin-4gb.dtsi). */
+&mem_client_3_size {
+	qcom,peripheral-size = <0x200000>;
+};
+
+/* TrustZone owns these GPIOs on sky (stock sky.dtb). */
+&tlmm {
+	qcom,gpios-reserved = <0 1 2 3 18 19 20 21>;
+};
+
+/* Sky is USB 2.0 only (stock sky.dtb). */
+&dwc3_0 {
+	usb-phy = <&usb2_phy0>, <&usb_nop_phy>;
+	maximum-speed = "high-speed";
+};
+
+&usb_nop_phy {
+	status = "okay";
+};
+
+&usb_qmp_dp_phy {
+	status = "disabled";
+};
+
+#include "ravelin-sky-glue.dtsi"
