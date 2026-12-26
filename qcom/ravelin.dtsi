@@ -1366,6 +1366,8 @@
 	};
 
 	ufshc_mem: ufshc@1d84000 {
+		qcom,max-cpus = <8>;
+		qcom,cluster-mask = <0x3f 0xc0>;
 		compatible = "qcom,ufshc";
 		reg = <0x1d84000 0x3000>,
 				<0x1d88000 0x18000>;
