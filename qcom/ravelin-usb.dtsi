@@ -57,6 +57,15 @@
 
 		extcon = <&eud>;
 
+		qcom,interconnect-values-nom =
+			<240000 700000>,
+			<0 2400>,
+			<0 40000>;
+		qcom,interconnect-values-svs =
+			<240000 700000>,
+			<0 2400>,
+			<0 40000>;
+
 		dwc3_0: dwc3@a600000 {
 			compatible = "snps,dwc3";
 			reg = <0x0 0xa600000 0x0 0xd800>;
@@ -95,6 +104,7 @@
 
 	/* USB port related High Speed PHY */
 	usb2_phy0: hsphy@88e3000 {
+		qcom,refgen-voltage-level = <0 1200000 1304000>;
 		compatible = "qcom,usb-hsphy-snps-femto";
 		reg = <0x88e3000 0x11c>,
 			<0x088e2000 0x4>;
