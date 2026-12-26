@@ -1434,6 +1434,7 @@
 		qcom,iommu-geometry = <0x40000000 0x10000000>;
 
 		status = "disabled";
+		boot_device_type = <0x0>;
 
 		qos0 {
 			mask = <0xf0>;
