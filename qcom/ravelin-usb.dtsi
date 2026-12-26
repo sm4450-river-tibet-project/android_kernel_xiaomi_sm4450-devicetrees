@@ -49,7 +49,6 @@
 			0x144 /* GSI_RING_BASE_ADDR_H */
 			0x1a4>; /* GSI_IF_STS */
 
-		usb-role-switch;
 
 		interconnect-names = "usb-ddr", "usb-ipa", "ddr-usb";
 		interconnects = <&aggre2_noc MASTER_USB3_0 &mc_virt SLAVE_EBI1>,
@@ -80,7 +79,6 @@
 			num-hc-interrupters = /bits/ 16 <3>;
 			dr_mode = "otg";
 			maximum-speed = "super-speed";
-			usb-role-switch;
 		};
 
 		port {
