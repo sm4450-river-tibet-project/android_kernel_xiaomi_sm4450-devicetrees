@@ -70,6 +70,7 @@
 
 		/* HS UART Instance */
 		qupv3_se2_4uart: qcom,qup_uart@988000 {
+		qcom,vote-index = <0 0 0>;
 			compatible = "qcom,msm-geni-serial-hs";
 			reg = <0x988000 0x4000>;
 			reg-names = "se_phys";
@@ -98,6 +99,7 @@
 
 		/* HST Debug UART Instance */
 		qupv3_se0_2uart: qcom,qup_uart@980000 {
+		qcom,vote-index = <0 0 0>;
 			compatible = "qcom,geni-debug-uart";
 			reg = <0x980000 0x4000>;
 			reg-names = "se_phys";
@@ -332,6 +334,7 @@
 
 		/* PORed Debug UART Instance */
 		qupv3_se7_2uart: qcom,qup_uart@a88000 {
+		qcom,vote-index = <0 0 0>;
 			compatible = "qcom,geni-debug-uart";
 			reg = <0xa88000 0x4000>;
 			reg-names = "se_phys";
