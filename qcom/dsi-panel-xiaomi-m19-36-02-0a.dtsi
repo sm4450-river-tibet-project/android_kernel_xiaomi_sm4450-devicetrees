@@ -48,6 +48,7 @@
 		qcom,dsi-phy-num = <0x00>;
 		qcom,dsi-ctrl-num = <0x00>;
 		qcom,mdss-dsi-panel-type = "dsi_video_mode";
+		qcom,mdss-dsi-te-pin-select = <1>;
 		qcom,mdss-dsi-panel-name = "xiaomi_m19_36_02_0a_fhd_dsc_video_dsi_panel";
 
 		qcom,mdss-dsi-display-timings {
