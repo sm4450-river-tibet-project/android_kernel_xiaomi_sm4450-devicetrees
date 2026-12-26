@@ -40,7 +40,13 @@
 		bootargs = "console=ttyMSM0,115200n8 earlycon=qcom_geni,0xa88000 loglevel=8 log_buf_len=8M loop.max_part=7 kasan=off rcupdate.rcu_expedited=1 rcu_nocbs=0-7 pstore.compress=none kpti=0 swiotlb=noforce cgroup.memory=nokmem,nosocket kswapd_per_node=2 slub_debug=- allow_file_spec_access cpufreq.default_governor=performance transparent_hugepage=never can.stats_timer=0 disable_dma32=on pcie_ports=compat fw_devlink.strict=1 restrict_cma_redirect=false android_arch_task_struct_size=512 hung_task_panic=1 softlockup_panic=1";
 	};
 
-	memory { device_type = "memory"; reg = <0 0 0 0>; };
+	memory {
+		ddr_manufacturer_id = <0x13>;
+		ddr_device_type = <0x07>;
+		ddr_size = <0x08>;
+		device_type = "memory";
+		reg = <0 0 0 0>;
+	};
 
 	ddr-regions { };
 
