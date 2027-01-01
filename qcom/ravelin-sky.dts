@@ -464,16 +464,22 @@
 	};
 };
 
-&kgsl_smmu {
-	gfx3d_user {
-		compatible = "qcom,smmu-kgsl-cb";
-		iommus = <&kgsl_smmu 0x0 0x400>;
-		qcom,iommu-dma = "disabled";
-	};
+&soc {
+	kgsl_msm_iommu: qcom,kgsl-iommu@3da0000 {
+		compatible = "qcom,kgsl-smmu-v2";
+		reg = <0x3da0000 0x40000>;
+		vddcx-supply = <&gpu_cc_cx_gdsc>;
 
-	gfx3d_secure {
-		compatible = "qcom,smmu-kgsl-cb";
-		iommus = <&kgsl_smmu 0x2 0x400>;
-		qcom,iommu-dma = "disabled";
+		gfx3d_user {
+			compatible = "qcom,smmu-kgsl-cb";
+			iommus = <&kgsl_smmu 0x0 0x400>;
+			qcom,iommu-dma = "disabled";
+		};
+
+		gfx3d_secure {
+			compatible = "qcom,smmu-kgsl-cb";
+			iommus = <&kgsl_smmu 0x2 0x400>;
+			qcom,iommu-dma = "disabled";
+		};
 	};
 };
