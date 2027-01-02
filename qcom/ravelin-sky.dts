@@ -47,14 +47,6 @@
 
 #include "ravelin-sky-glue.dtsi"
 
-/* Audio: CLO AudioReach stack (techpack audio-kernel-ar, handset 12.1 r1).
-   DT ported from CLO audio-devicetree audio-kernel.lnx.6.6.r3-rel
-   (waipio-audio/waipio-lpi/parrot-audio-overlay), adapted to sky using the
-   stock sky08 DTB: model ravelin-qrd-snd-card, wcd937x codec, wsa macros off. */
-#include "audio/waipio-audio.dtsi"
-#include "audio/parrot-audio-overlay.dtsi"
-#include "audio/waipio-lpi.dtsi"
-
 /* GPU node ported from mist (SM4450 / Adreno613v1) vendor_boot base DTB */
 &msm_gpu {
 	nvmem-cell-names = "speed_bin";
