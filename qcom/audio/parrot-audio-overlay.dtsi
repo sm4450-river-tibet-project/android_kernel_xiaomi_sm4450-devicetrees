@@ -38,6 +38,7 @@
 		qcom,va-swr-gpios = <&va_swr_gpios>;
 		swr2: va_swr_master {
 			compatible = "qcom,swr-mstr";
+			qcom,swr-master-version = <0x01070000>;
 			#address-cells = <2>;
 			#size-cells = <0>;
 			clock-names = "lpass_core_hw_vote",
@@ -96,6 +97,7 @@
 		clocks = <&clock_audio_rx_mclk2_2x_clk 0>;
 		swr1: rx_swr_master {
 			compatible = "qcom,swr-mstr";
+			qcom,swr-master-version = <0x01070000>;
 			#address-cells = <2>;
 			#size-cells = <0>;
 			clock-names = "lpass_core_hw_vote",
